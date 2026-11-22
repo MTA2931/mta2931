@@ -26,7 +26,6 @@ Currently focused on web development, Python, Django, and building useful projec
 * 🌐 Building websites, web applications, and developer tools
 * 📚 Continuously learning and improving my development skills
 * 🛠️ Interested in AI, automation, cloud technologies, and software development
-* 🚀 Building projects under **MTA Company**
 
 ---
 
