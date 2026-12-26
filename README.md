@@ -35,7 +35,7 @@ Currently focused on web development, Python, Django, and building useful projec
 
 ### Languages & Frameworks
 
-[![My Skills](https://skillicons.dev/icons?i=python,flask,django,golang,js,react,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,flask,django,golang,nodejs,js,react,html,css)](https://skillicons.dev)
 
 ### Tools & Technologies
 
